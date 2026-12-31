@@ -1,0 +1,149 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy New Year, My Love</title>
+<meta name="claude:search" content="A New Year love surprise: pop a champagne bottle, watch a countdown with heart fireworks, play a matching game to find a key, then unlock a love letter.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<svg id="paris" viewBox="0 0 400 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+<canvas id="sky"></canvas>
+
+<section id="start" class="on">
+<h2>One night in Paris, just us</h2>
+<div id="num" aria-live="polite" hidden>10</div>
+<svg id="toast" viewBox="0 0 300 350" role="img" aria-label="Champagne bottle labelled For My Love on a candlelit table">
+<defs>
+<linearGradient id="bg" x1="0" x2="1"><stop stop-color="#06261c"/><stop offset=".3" stop-color="#3aa57d"/><stop offset="1" stop-color="#06261c"/></linearGradient>
+<linearGradient id="au" x1="0" x2="1"><stop stop-color="#a87422"/><stop offset=".4" stop-color="#ffeaa6"/><stop offset="1" stop-color="#b8842c"/></linearGradient>
+<radialGradient id="gl"><stop stop-color="#ffd27a" stop-opacity=".8"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="150" cy="240" rx="170" ry="130" fill="url(#gl)" opacity=".45"/>
+<g id="glass">
+<path d="M28 150H72Q76 214 50 218Q24 214 28 150Z" fill="#ffffff26" stroke="#fff" stroke-width="2"/>
+<path d="M31 172H69Q68 212 50 213Q32 212 31 172Z" fill="url(#au)"/>
+<g fill="#fff">
+<circle class="bub" cx="43" cy="206" r="2"/>
+<circle class="bub" cx="55" cy="200" r="3" style="animation-delay:.7s"/>
+<circle class="bub" cx="50" cy="208" r="1.5" style="animation-delay:1.2s"/>
+</g>
+<path d="M50 218V278M30 280H70" stroke="#fff" stroke-width="3"/>
+</g>
+<use href="#glass" x="200"/>
+<path d="M135 70H165V118Q192 140 192 172V272Q192 282 182 282H118Q108 282 108 272V172Q108 140 135 118Z" fill="url(#bg)"/>
+<path d="M135 70H165V118H135Z" fill="url(#au)"/>
+<path d="M119 175V268" stroke="#fff" stroke-width="4" opacity=".35" stroke-linecap="round"/>
+<rect x="113" y="176" width="74" height="84" rx="8" fill="#fff6ea" stroke="url(#au)" stroke-width="4"/>
+<g text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" font-weight="700" fill="#8a1f4c">
+<text x="150" y="201" font-size="20">For</text>
+<text x="150" y="224" font-size="19">My Love</text>
+<path transform="translate(141 234) scale(.75)" fill="#b3154f" d="M12 21C5 16 2 12.500 2 8.500C2 5.500 4.300 3.500 7 3.500C9 3.500 11 4.700 12 6.500C13 4.700 15 3.500 17 3.500C19.700 3.500 22 5.500 22 8.500C22 12.500 19 16 12 21Z"/>
+</g>
+<circle id="mouth" cx="150" cy="70" r="1" fill="none"/>
+<g id="cork" tabindex="0" role="button" aria-label="Slide the cap up to open the bottle">
+<circle cx="150" cy="48" r="42" fill="transparent"/>
+<path d="M137 70V56Q132 40 150 40Q168 40 163 56V70Z" fill="#d9ab76" stroke="#ffd98a" stroke-width="1.5"/>
+<path class="tw" d="M138 26L150 14L162 26M138 14L150 2L162 14" fill="none" stroke="#ffd98a" stroke-width="3" stroke-linecap="round"/>
+</g>
+<ellipse cx="150" cy="284" rx="148" ry="17" fill="#141233" stroke="url(#au)" stroke-width="2"/>
+<path d="M2 284Q4 318 0 346Q25 334 50 346Q75 334 100 346Q125 334 150 346Q175 334 200 346Q225 334 250 346Q275 334 300 346Q296 318 298 284Q260 304 150 302Q40 304 2 284Z" fill="#2a1236" stroke="#c9964a"/>
+<g fill="#f3e3c3"><rect x="10" y="240" width="7" height="44" rx="2"/><rect x="283" y="240" width="7" height="44" rx="2"/></g>
+<path fill="#ffd27a" d="M13.5 222Q21 234 13.5 239Q6 234 13.5 222ZM286.5 222Q294 234 286.5 239Q279 234 286.5 222Z"/>
+<circle cx="14" cy="256" r="18" fill="url(#gl)" class="tw"/>
+<circle cx="286" cy="256" r="18" fill="url(#gl)" class="tw"/>
+</svg>
+<p id="tip">Slide the cap up to open it</p>
+</section>
+
+<section id="wish"><h1>Happy New Year<br>My KUCHUUUUU PUCHUUUUU❤️</h1></section>
+
+<section id="cute">
+<svg class="big" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 16 2 12.500 2 8.500C2 5.500 4.300 3.500 7 3.500C9 3.500 11 4.700 12 6.500C13 4.700 15 3.500 17 3.500C19.700 3.500 22 5.500 22 8.500C22 12.500 19 16 12 21Z"/></svg>
+<h2>Happy New Year amr jaanuu shona pookie bear🧸❤️,<br>I love you so much</h2>
+<button data-go="locked">I have something for you</button>
+</section>
+
+<section id="locked">
+<h2>My heart is locked</h2>
+<button id="lock" aria-label="Heart-shaped lock">
+<svg viewBox="0 0 200 230">
+<path id="shackle" d="M62 100V62Q62 18 100 18Q138 18 138 62V100" fill="none" stroke="#f3cf73" stroke-width="18" stroke-linecap="round"/>
+<path d="M100 220C40 180 10 145 10 110C10 82 30 66 55 66C76 66 92 78 100 94C108 78 124 66 145 66C170 66 190 82 190 110C190 145 160 180 100 220Z" fill="#ff5c8f" stroke="#ffd98a" stroke-width="7"/>
+<path d="M32 108Q34 86 56 84" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+<circle cx="100" cy="128" r="14" fill="#5a1234"/>
+<path d="M93 135L88 168H112L107 135Z" fill="#5a1234"/>
+</svg>
+</button>
+<p id="hint">Only you can find the key.</p>
+<button id="find" data-go="game">Find the key</button>
+</section>
+
+<section id="game">
+<h2>Game one: match our hearts</h2>
+<div id="grid"></div>
+<button id="next" hidden data-go="game2">Play game two</button>
+</section>
+
+<section id="game2">
+<h2>Game two: close the distance</h2>
+<p id="score">Drag him across the bridge to her</p>
+<svg id="meet" viewBox="0 0 360 250" tabindex="0" aria-label="A boy and a girl on a moonlit bridge. Drag or press the right arrow to bring him to her">
+<circle cx="180" cy="105" r="92" fill="#fff1c9" style="filter:drop-shadow(0 0 30px #ffd98a)"/>
+<g id="him"><g class="lean" fill="#0a0616"><circle cy="-118" r="15"/><path d="M12-124L19-115L11-111ZM-6-106H7V-96L20-88L23-45H14L11-70L13 0H3L0-48L-6 0H-16L-13-70L-20-45H-27L-18-90L-6-96Z"/></g></g>
+<g transform="translate(270 215) scale(-1 1)"><g class="lean" fill="#0a0616"><circle cy="-112" r="14"/><circle cx="-13" cy="-120" r="9"/><path d="M11-118L18-109L10-105ZM-13-116Q-30-90-20-66L-6-100ZM-5-100H6V-90L15-82L28-42H21L9-70L12-60L28 0H-28L-12-60L-10-70L-17-45H-23L-15-86L-5-92Z"/></g></g>
+<path d="M0 215H360M0 190H360" stroke="#d9ad5b" stroke-width="4"/>
+<path d="M15 190V215M45 190V215M75 190V215M105 190V215M135 190V215M165 190V215M195 190V215M225 190V215M255 190V215M285 190V215M315 190V215M345 190V215" stroke="#d9ad5b" stroke-width="2"/>
+</svg>
+<button id="key" hidden aria-label="Take the key">
+<svg width="90" height="36" viewBox="0 0 90 36" fill="none" stroke="#f3cf73" stroke-width="5" aria-hidden="true"><circle cx="18" cy="18" r="13"/><path d="M31 18H86M70 18V31M82 18V28"/></svg>
+<br>Take my key
+</button>
+</section>
+
+
+<section id="letter">
+  <h2>For you, my love</h2>
+
+  <button id="env">
+    <b>
+      <svg class="ht" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 21C5 16 2 12.500 2 8.500C2 5.500 4.300 3.500 7 3.500C9 3.500 11 4.700 12 6.500C13 4.700 15 3.500 17 3.500C19.700 3.500 22 5.500 22 8.500C22 12.500 19 16 12 21Z"/>
+      </svg>
+    </b>
+    Tap to open my letter
+  </button>
+
+  <div class="letter-layout">
+
+    <!-- LEFT PHOTO FRAME -->
+    <div class="photo-frame photo-left">
+      <div class="photo-inner">
+        <img src="photo1.jpg" alt="Our beautiful memory together">
+      </div>
+      <span>My favourite person ❤️</span>
+    </div>
+
+    <!-- YOUR LOVE LETTER -->
+    <div id="paper" hidden></div>
+
+    <!-- RIGHT PHOTO FRAME -->
+    <div class="photo-frame photo-right">
+      <div class="photo-inner">
+        <img src="photo2.jpg" alt="Another beautiful memory of us">
+      </div>
+      <span>Forever us ✨</span>
+    </div>
+
+  </div>
+</section>
+
+
+<canvas id="dust"></canvas>
+</body>
+</html>
+
