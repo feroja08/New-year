@@ -1,6 +1,6 @@
 
 // PUT YOUR LETTER BETWEEN THE ` MARKS
-const LETTER=`My Kuchu Puchuuu,
+const LETTER=`My Kuchu Puchuuu, 
 
 It has been a long year. A very, very long year filled with countless arguments, endless love, care, laughter, tears and memories. We have had our moments of hardship and our moments of pure happiness. There were days when things felt difficult, days when we didn't understand each other, and days when all we needed was a little more patience and love. But through it all, here we are. Another year has come to an end, and I still have you. And honestly, that is one of the biggest blessings I could ever ask for.
 
